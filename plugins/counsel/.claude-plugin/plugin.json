@@ -1,0 +1,9 @@
+{
+  "name": "counsel",
+  "description": "Convene a 5-skeptic council to stress-test a decision, idea, or plan. Five independent skeptics attack from different angles in parallel (technical, market, resource, premise, execution), then synthesize what survives.",
+  "author": {
+    "name": "Brian Snow",
+    "email": "info@snowai.studio"
+  },
+  "version": "0.1.0"
+}

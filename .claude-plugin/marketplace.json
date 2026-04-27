@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "counsel-plugin",
+  "description": "The 5-Skeptic Council — adversarial decision review for Claude Code",
+  "owner": {
+    "name": "Brian Snow",
+    "email": "info@snowai.studio"
+  },
+  "plugins": [
+    {
+      "name": "counsel",
+      "description": "Convene a 5-skeptic council to stress-test a decision. Five independent skeptics attack from different angles in parallel (technical, market, resource, premise, execution), then synthesize what survives.",
+      "category": "productivity",
+      "source": "./plugins/counsel",
+      "homepage": "https://github.com/bsnow98-cmyk/counsel-plugin"
+    }
+  ]
+}
